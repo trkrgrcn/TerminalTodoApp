@@ -53,3 +53,11 @@ make
 ./TodoApp
 ```
 
+## ScreenShots
+
+<img width="1897" height="1025" alt="image" src="https://github.com/user-attachments/assets/0b1cb520-c470-4bc5-b1ef-74218ebef2e4" />
+
+### Add New Task
+<img width="1900" height="1013" alt="image" src="https://github.com/user-attachments/assets/61af8645-f69d-4c89-8016-277843fa4b5f" />
+
+
