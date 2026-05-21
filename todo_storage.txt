@@ -1,0 +1,18 @@
+[CATEGORIES]
+General
+Work
+Personal
+School
+[PENDING]
+TASK_START
+Work
+Learn C++ FTXUI
+- Master the component structure.
+- Figure out layout mechanics.
+TASK_END
+TASK_START
+Personal
+Read a Book
+Read at least 20 pages every day.
+TASK_END
+[COMPLETED]
